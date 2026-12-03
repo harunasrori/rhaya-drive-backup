@@ -1,0 +1,24 @@
+.*
+.*/**
+$RECYCLE.BIN/**
+System Volume Information/**
+**/*Auto-Save/**
+**/*Audio Previews/**
+**/*Video Previews/**
+**/*Optimized Media/**
+**/*Proxy Media/**
+**/Motion Templates.localized/**
+**/__TEMP/**
+**/Render Files/**
+**/Transcoded Media/**
+**/Thumbnail Media/**
+**/Analysis Files/**
+*.lrv
+*.thm
+*.pek
+*.cfa
+scan-drive.command
+scan-drive.bat
+scan-drive.ps1
+file-index-*
+storage-file-index-scanner*.zip

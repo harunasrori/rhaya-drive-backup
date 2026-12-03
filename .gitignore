@@ -1,0 +1,5 @@
+# Run output: copy logs and check reports go to 00_INFO in the shared drive, not git
+logs/
+*.log
+*-check.txt
+.DS_Store
